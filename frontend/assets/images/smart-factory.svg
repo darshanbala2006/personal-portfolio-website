@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="AI-Powered Smart Factory Advisor Dashboard Preview">
+  <defs>
+    <linearGradient id="sfBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="sfLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sfBg)"/>
+  <rect x="34" y="28" width="732" height="394" rx="16" fill="#0b1120" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="60" y="68" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">AI-Powered Smart Factory Advisor</text>
+  <rect x="596" y="46" width="146" height="28" rx="14" fill="#0c4a6e" stroke="#38bdf8"/>
+  <circle cx="614" cy="60" r="4.5" fill="#22d3ee"/>
+  <text x="628" y="64" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#e0f2fe">AI MODEL ACTIVE</text>
+
+  <!-- OEE Gauge Card -->
+  <rect x="58" y="96" width="212" height="170" rx="12" fill="#111827" stroke="#1e293b"/>
+  <text x="76" y="122" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#94a3b8">OVERALL PLANT OEE</text>
+  <circle cx="164" cy="192" r="50" fill="none" stroke="#1e293b" stroke-width="12"/>
+  <circle cx="164" cy="192" r="50" fill="none" stroke="#38bdf8" stroke-width="12" stroke-dasharray="264 314" stroke-linecap="round" transform="rotate(-90 164 192)"/>
+  <text x="164" y="198" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="22" font-weight="800" fill="#ffffff">89.4%</text>
+
+  <!-- Telemetry Waveform -->
+  <rect x="288" y="96" width="454" height="170" rx="12" fill="#111827" stroke="#1e293b"/>
+  <text x="308" y="122" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#94a3b8">CNC-04 SPINDLE TELEMETRY &amp; ANOMALY SCORE</text>
+  <g stroke="#1e293b" stroke-width="1">
+    <line x1="308" y1="154" x2="720" y2="154"/>
+    <line x1="308" y1="194" x2="720" y2="194"/>
+    <line x1="308" y1="234" x2="720" y2="234"/>
+  </g>
+  <polyline points="308,218 354,202 396,214 440,180 484,196 528,158 574,174 618,142 664,162 716,136" fill="none" stroke="url(#sfLine)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="618" cy="142" r="6" fill="#f59e0b" stroke="#0b1120" stroke-width="2"/>
+
+  <!-- AI Advisor Recommendations -->
+  <rect x="58" y="284" width="684" height="114" rx="12" fill="#111827" stroke="#2563eb"/>
+  <rect x="76" y="302" width="124" height="24" rx="6" fill="#1d4ed8"/>
+  <text x="138" y="318" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#ffffff">AI ADVISOR INSIGHT</text>
+  <text x="216" y="319" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Predicted Bearing Wear on Assembly Line B (Confidence: 94%)</text>
+  <text x="76" y="350" font-family="Segoe UI, sans-serif" font-size="12" fill="#cbd5e1">Recommended Action: Schedule preventive lubrication during 14:00 shift changeover to prevent 3.5h downtime.</text>
+  <rect x="76" y="366" width="188" height="18" rx="9" fill="#064e3b"/>
+  <text x="170" y="379" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#34d399">Estimated Savings: ₹1,45,000 / incident</text>
+</svg>

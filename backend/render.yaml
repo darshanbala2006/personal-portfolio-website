@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: darshan-portfolio-backend
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 2 --timeout 60
+    healthCheckPath: /api/health
+    envVars:
+      - key: FLASK_ENV
+        value: production
+      - key: FLASK_DEBUG
+        value: "false"
+      - key: MONGO_URI
+        sync: false
+      - key: MONGO_DB_NAME
+        value: portfolio_db
+      - key: CORS_ORIGINS
+        sync: false
+      - key: ADMIN_API_KEY
+        generateValue: true
