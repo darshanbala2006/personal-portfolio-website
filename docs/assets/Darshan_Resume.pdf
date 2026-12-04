@@ -1,0 +1,118 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2547 >>
+stream
+BT
+/F2 20 Tf
+1 0 0 1 54 750 Tm
+(DARSHAN) Tj
+/F1 11 Tf
+1 0 0 1 54 724 Tm
+(Full Stack Developer  |  Python, Flask, JavaScript, Bootstrap, MySQL, MongoDB) Tj
+/F1 9.5 Tf
+1 0 0 1 54 707 Tm
+(Email: darshan.dev@example.com  |  GitHub: github.com/darshan-dev  |  India) Tj
+/F2 12 Tf
+1 0 0 1 54 681.5 Tm
+(CAREER OBJECTIVE) Tj
+/F1 10 Tf
+1 0 0 1 54 663.5 Tm
+(Detail-oriented Full Stack Developer passionate about architecting scalable web) Tj
+/F1 10 Tf
+1 0 0 1 54 647.5 Tm
+(applications with Python Flask, modern responsive UIs, and MongoDB/MySQL databases.) Tj
+/F2 12 Tf
+1 0 0 1 54 623.5 Tm
+(TECHNICAL SKILLS) Tj
+/F1 10 Tf
+1 0 0 1 54 605.5 Tm
+(Frontend: HTML5, CSS3, Bootstrap 5, JavaScript \\(ES6+\\), Responsive Design) Tj
+/F1 10 Tf
+1 0 0 1 54 589.5 Tm
+(Backend:  Python, Flask, RESTful APIs, Input Validation, Gunicorn) Tj
+/F1 10 Tf
+1 0 0 1 54 573.5 Tm
+(Database: MongoDB, MongoDB Atlas, MySQL, Schema Design & Indexing) Tj
+/F1 10 Tf
+1 0 0 1 54 557.5 Tm
+(Tools:    Git, GitHub, VS Code, Render, Netlify, Vercel, Postman) Tj
+/F2 12 Tf
+1 0 0 1 54 533.5 Tm
+(KEY PROJECTS) Tj
+/F2 10.5 Tf
+1 0 0 1 54 515.5 Tm
+(1. AutoCare Management System) Tj
+/F1 9.5 Tf
+1 0 0 1 54 499.0 Tm
+(   Full-stack garage & vehicle service workflow platform with booking, bay) Tj
+/F1 9.5 Tf
+1 0 0 1 54 483.5 Tm
+(   tracking, inventory management, and invoice analytics \\(Flask, MySQL, Bootstrap\\).) Tj
+/F2 10.5 Tf
+1 0 0 1 54 468.0 Tm
+(2. Online Job Portal) Tj
+/F1 9.5 Tf
+1 0 0 1 54 451.5 Tm
+(   End-to-end recruitment platform with smart job filtering, candidate profiles,) Tj
+/F1 9.5 Tf
+1 0 0 1 54 436.0 Tm
+(   and application tracking backed by Python Flask and MongoDB.) Tj
+/F2 10.5 Tf
+1 0 0 1 54 420.5 Tm
+(3. Explore India Tourism Website) Tj
+/F1 9.5 Tf
+1 0 0 1 54 404.0 Tm
+(   Responsive travel discovery portal showcasing Indian heritage & curated) Tj
+/F1 9.5 Tf
+1 0 0 1 54 388.5 Tm
+(   itineraries built with HTML5, CSS3, Bootstrap 5, and interactive JavaScript.) Tj
+/F2 10.5 Tf
+1 0 0 1 54 373.0 Tm
+(4. AI-Powered Smart Factory Advisor) Tj
+/F1 9.5 Tf
+1 0 0 1 54 356.5 Tm
+(   Industrial analytics dashboard for OEE monitoring and predictive maintenance) Tj
+/F1 9.5 Tf
+1 0 0 1 54 341.0 Tm
+(   insights using Python, Flask APIs, MongoDB, and telemetry visualizations.) Tj
+/F2 12 Tf
+1 0 0 1 54 317.5 Tm
+(EDUCATION & CERTIFICATIONS) Tj
+/F1 10 Tf
+1 0 0 1 54 299.5 Tm
+(Bachelor of Engineering / Technology in Computer Science \\(Update with your institution\\)) Tj
+/F1 10 Tf
+1 0 0 1 54 283.5 Tm
+(Completed Full Stack Web Development Internship & Cloud/AI Technical Workshops.) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2995
+%%EOF

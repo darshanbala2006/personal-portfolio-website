@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="Darshan - Full Stack Developer Portrait">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.38"/>
+      <stop offset="65%" stop-color="#2563eb" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="suitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2a77f"/>
+      <stop offset="100%" stop-color="#c9855c"/>
+    </linearGradient>
+    <clipPath id="circleClip">
+      <circle cx="240" cy="240" r="228"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#circleClip)">
+    <rect width="480" height="480" fill="url(#bgGrad)"/>
+    <rect width="480" height="480" fill="url(#glow)"/>
+
+    <!-- Subtle tech grid -->
+    <g stroke="#60a5fa" stroke-opacity="0.1" stroke-width="1">
+      <line x1="0" y1="96" x2="480" y2="96"/>
+      <line x1="0" y1="192" x2="480" y2="192"/>
+      <line x1="0" y1="288" x2="480" y2="288"/>
+      <line x1="0" y1="384" x2="480" y2="384"/>
+      <line x1="96" y1="0" x2="96" y2="480"/>
+      <line x1="192" y1="0" x2="192" y2="480"/>
+      <line x1="288" y1="0" x2="288" y2="480"/>
+      <line x1="384" y1="0" x2="384" y2="480"/>
+    </g>
+
+    <!-- Studio Halo Ring -->
+    <circle cx="240" cy="210" r="142" fill="none" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="10 8"/>
+
+    <!-- Shoulders & Blazer -->
+    <path d="M88 480 C94 378 148 334 240 334 C332 334 386 378 392 480 Z" fill="url(#suitGrad)"/>
+    <!-- Crisp White Crew Neck -->
+    <path d="M188 340 Q240 388 292 340 L276 410 Q240 426 204 410 Z" fill="#f8fafc"/>
+    <!-- Blazer Lapels -->
+    <path d="M174 342 L212 438 L152 440 Z" fill="#172554" opacity="0.9"/>
+    <path d="M306 342 L268 438 L328 440 Z" fill="#172554" opacity="0.9"/>
+
+    <!-- Neck -->
+    <rect x="212" y="278" width="56" height="72" rx="24" fill="#c58159"/>
+
+    <!-- Ears -->
+    <ellipse cx="166" cy="214" rx="13" ry="22" fill="#cc8860"/>
+    <ellipse cx="314" cy="214" rx="13" ry="22" fill="#cc8860"/>
+
+    <!-- Face -->
+    <path d="M170 184 C170 124 310 124 310 184 L310 226 C310 278 278 308 240 308 C202 308 170 278 170 226 Z" fill="url(#skinGrad)"/>
+
+    <!-- Hair -->
+    <path d="M164 196 C158 136 196 96 248 96 C298 96 324 134 316 196 C308 164 290 148 256 144 C218 140 184 156 164 196 Z" fill="#0f172a"/>
+    <path d="M186 122 Q244 92 296 126" fill="none" stroke="#334155" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+
+    <!-- Eyebrows -->
+    <path d="M192 184 Q210 176 226 183" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+    <path d="M254 183 Q270 176 288 184" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Modern Glasses -->
+    <rect x="184" y="192" width="48" height="32" rx="10" fill="#ffffff" fill-opacity="0.1" stroke="#38bdf8" stroke-width="3.2"/>
+    <rect x="248" y="192" width="48" height="32" rx="10" fill="#ffffff" fill-opacity="0.1" stroke="#38bdf8" stroke-width="3.2"/>
+    <line x1="232" y1="206" x2="248" y2="206" stroke="#38bdf8" stroke-width="3.2"/>
+
+    <!-- Eyes -->
+    <circle cx="208" cy="208" r="5.5" fill="#0f172a"/>
+    <circle cx="272" cy="208" r="5.5" fill="#0f172a"/>
+    <circle cx="210" cy="206" r="1.8" fill="#ffffff"/>
+    <circle cx="274" cy="206" r="1.8" fill="#ffffff"/>
+
+    <!-- Nose & Smile -->
+    <path d="M240 206 L236 236 Q240 241 247 237" fill="none" stroke="#a86843" stroke-width="3" stroke-linecap="round"/>
+    <path d="M216 260 Q240 278 264 260" fill="none" stroke="#7c2d12" stroke-width="4" stroke-linecap="round"/>
+    <path d="M222 263 Q240 273 258 263" fill="#ffffff" opacity="0.9"/>
+
+    <!-- Subtle Beard Contour -->
+    <path d="M174 236 C178 282 208 306 240 306 C272 306 302 282 306 236 C294 264 274 282 240 282 C206 282 186 264 174 236 Z" fill="#1e293b" fill-opacity="0.18"/>
+
+    <!-- Floating Code Badge -->
+    <g transform="translate(318, 344)">
+      <rect width="108" height="40" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#38bdf8" stroke-width="1.5"/>
+      <text x="54" y="25" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">&lt;FullStack /&gt;</text>
+    </g>
+  </g>
+</svg>
